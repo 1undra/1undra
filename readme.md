@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Tundra
+# 👋 Hi, I'm Trax
 
 15 y/o developer from France.  
 Working with Rust, TypeScript, and currently learning C++.  
