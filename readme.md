@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm Trax
 
 15 y/o developer from France.  
@@ -6,4 +7,4 @@ Interested in Unreal Engine.
 
 ---
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=1undra&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=1undra&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=1undra&show_icons=true&include_all_commits=true&theme=dark_github)
