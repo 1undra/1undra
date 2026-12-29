@@ -2,7 +2,7 @@
 # 👋 Hi, I'm Trax
 
 15 y/o developer from France.  
-Working with Rust, TypeScript, C# and currently learning C#.  
+Working with Rust, TypeScript, C# and currently learning C++.  
 Interested in Unreal Engine.
 
 ---
